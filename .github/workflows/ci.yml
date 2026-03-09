@@ -1,0 +1,14 @@
+name: Hello CI Pipeline
+
+on: push
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v3
+
+      - name: Run Hello Script
+        run: bash hello.sh
